@@ -1,0 +1,6 @@
+streamlit
+langchain-google-genai
+langgraph
+langchain
+langchain-core
+langgraph_swarm
